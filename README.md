@@ -16,11 +16,11 @@
 <!-- 👋 INTRODUCTION -->
 
 <h1 align="center">
-  Hey there, I'm <span style="color:#E75480;">[Shriramsethu S]</span> 👋
+  Hey there, I'm <span style="color:#E75480;">Shriramsethu S</span> 👋
 </h1>
 
 <h3 align="center">
-  💻 Computer Science Engineering Student | Developer | Tech Enthusiast
+  💻 Computer Science Engineering Graduate | Developer | Tech Enthusiast
 </h3>
 
 <p align="center">
@@ -47,11 +47,11 @@
 
 ### Hey! Thanks for visiting my profile!
 
-I'm **[Shriramsethu S]**, a Computer Science Engineering student passionate about technology, programming, and creating meaningful digital experiences.
+I'm **Shriramsethu S**, a Computer Science Engineering student passionate about technology, programming, and creating meaningful digital experiences.
 
-- 🎓 Currently pursuing B.E. Computer Science Engineering.
+- 🎓 B.E. Computer Science Engineering Graduate.
 - 💻 Interested in Full Stack Development.
-- 🌱 Currently learning React.js, JavaScript and Python.
+- 🌱 Currently learning React.js, JavaScript and Java.
 - 🚀 Exploring AI, Cloud Computing and Software Development.
 - 🧠 Always curious about learning new technologies.
 - 🤝 Open to collaborations, hackathons and exciting projects.
@@ -84,7 +84,7 @@ I'm **[Shriramsethu S]**, a Computer Science Engineering student passionate abou
 <h3 align="center">💻 Programming Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,cs,js&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,java,cs,js&theme=dark" />
 </p>
 
 <h3 align="center">🌐 Frontend Development</h3>
@@ -96,7 +96,7 @@ I'm **[Shriramsethu S]**, a Computer Science Engineering student passionate abou
 <h3 align="center">⚙️ Backend & Database</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,mysql,mongodb,firebase&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nodejs,mysql,mongodb,firebase&theme=dark" />
 </p>
 
 <h3 align="center">🔧 Tools & Platforms</h3>
@@ -215,7 +215,7 @@ IMPORTANT:
 
 <p align="center">
 
-  <a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
+  <a href="https://www.linkedin.com/in/shriramsethu-s-095a05257//">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 
@@ -235,7 +235,7 @@ IMPORTANT:
     <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
 
-  <a href="mailto:[YOUR_EMAIL@gmail.com]">
+  <a href="mailto:shriramsethus12a314@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 
@@ -258,7 +258,7 @@ IMPORTANT:
 </p>
 
 <p align="center">
-  <b>💗 Designed with passion by [Shriramsethu S]</b>
+  <b>💗 Designed with passion by Shriramsethu S</b>
 </p>
 
 <!-- ====================================================== -->
